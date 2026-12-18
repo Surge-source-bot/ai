@@ -5,7 +5,7 @@
   "compatibility_date": "2025-03-10",
   "compatibility_flags": ["nodejs_compat"],
   "vars": {
-    "MCP_RESOURCE": "http://localhost:8788/mcp"
+    "MCP_RESOURCE": "https://mcp-google-oauth.estebandmelgares.workers.dev/mcp"
   },
   "kv_namespaces": [
     {
